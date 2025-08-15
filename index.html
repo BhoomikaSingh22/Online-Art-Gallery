@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtVision Gallery | Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+   <header>
+    <div class="logo">ArtVision</div>
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="artists.html">Artists</a></li>
+            <li><a href="exhibitions.html">Exhibitions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="search">
+        <input type="text" placeholder="Search artworks...">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</header>
+
+     <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Discover Beautiful Artworks</h1>
+                <p>Explore our curated collection of paintings, sculptures, and digital art from talented artists worldwide.</p>
+                <a href="gallery.html" class="cta">Browse Gallery</a>
+            </div>
+        </section>
+        
+        <section id="categories">
+            <h2>Art Categories</h2>
+            <div class="category-grid">
+                <a href="IMAGES/ART1.JPG" class="category" data-category="painting">
+                    <img src="images/art7.jpg" alt="Paintings Collection">
+                    <h3>Paintings</h3>
+                </a>
+                <a href="IMAGES/ARTISTS10.JPG" class="category" data-category="sculpture">
+                    <img src="images/art12.jpg" alt="Sculptures Collection">
+                    <h3>Sculptures</h3>
+                </a>
+                <a href="IMAGES/ART5.JPG" class="category" data-category="photography">
+                    <img src="images/art3.jpg" alt="Photography Collection">
+                    <h3>Photography</h3>
+                </a>
+                <a href="IMAGES/ART4.JPG" class="category" data-category="digital">
+                    <img src="images/art9.jpg" alt="Digital Art Collection">
+                    <h3>Digital Art</h3>
+                </a>
+            </div>
+        </section>
+
+        <section id="artist-spotlight">
+            <h2>Artist Spotlight</h2>
+            <div class="artist-card">
+                <img src="images/ART4.JPG" alt="Featured Artist">
+                <div class="artist-info">
+                    <h3>Maria Rodriguez</h3>
+                    <p class="artist-bio">Contemporary painter known for vibrant abstract works that explore themes of identity and culture.</p>
+                    <a href="artists.html" class="view-works">View Works</a> <!-- Changed to anchor -->
+                </div>
+            </div>
+        </section>
+
+    <section class="upcoming-events">
+        <h2>Upcoming Events</h2>
+        <div class="events-list">
+            <div class="event-card">
+                <img src="images/places5.jpg" alt="Exhibition preview">
+                <div class="event-info">
+                    <h3>Modern Perspectives</h3>
+                    <p class="date">Jan 15 - Jan 30, 2025</p>
+                    <p>Exploring contemporary art movements from around the world</p>
+                    <a href="exhibition-detail.html?id=1" class="btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About ArtVision</h3>
+                <p>Dedicated to showcasing emerging and established artists since 2015.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="exhibitions.html">Current Exhibitions</a></li>
+                    <li><a href="artist.css">Artist Submissions</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 ArtVision Gallery. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

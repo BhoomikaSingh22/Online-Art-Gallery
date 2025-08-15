@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtVision Gallery | Exhibitions</title>
+    <link rel="stylesheet" href="styles1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ArtVision</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="artists.html">Artists</a></li>
+                <li><a href="exhibitions.html" class="active">Exhibitions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="search">
+            <input type="text" placeholder="Search exhibitions..." id="search-input">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </header>
+
+    <main class="exhibitions-main">
+        <section id="exhibitions-header">
+            <h1>Current & Upcoming Exhibitions</h1>
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="status-filter">Status:</label>
+                    <select id="status-filter">
+                        <option value="all">All Exhibitions</option>
+                        <option value="current">Current</option>
+                        <option value="upcoming">Upcoming</option>
+                        <option value="past">Past</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- exhibitions.html -->
+<!-- ... previous code ... -->
+         <section id="exhibitions-grid">
+           <div class="exhibitions-container">
+             <div class="exhibition-card">
+                <img src="images/exhibitions/modern_perspectives.jpg" alt="Modern Perspectives Exhibition">
+             <div class="exhibition-info">
+                <h2>Modern Perspectives</h2>
+                <p class="exhibition-date">June 15 - July 30, 2023</p>
+                <p class="exhibition-location">Main Gallery, New York</p>
+                <p class="exhibition-description">A groundbreaking exhibition showcasing contemporary art movements...</p>
+                <a href="exhibition-detail.html?id=1" class="btn">View Details</a>
+             </div>
+             </div>
+        <!-- More exhibition cards... -->
+         </div>
+         </section>
+<!-- ... rest of the file ... -->
+
+        <section id="past-exhibitions">
+            <h2>Past Exhibitions</h2>
+            <div class="past-exhibitions-grid" id="past-exhibitions-grid">
+                <!-- Past exhibitions will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About ArtVision</h3>
+                <p>Dedicated to showcasing emerging and established artists since 2015.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                 <ul>
+                    <li><a href="exhibitions.html">Current Exhibitions</a></li>
+                    <li><a href="artist.css">Artist Submissions</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 ArtVision Gallery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for exhibition details -->
+    <div id="exhibition-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modal-exhibition-image" src="" alt="Exhibition">
+                <div class="modal-info">
+                    <h2 id="modal-exhibition-title"></h2>
+                    <p id="modal-exhibition-dates"></p>
+                    <p id="modal-exhibition-location"></p>
+                    <p id="modal-exhibition-description"></p>
+                    <p id="modal-exhibition-artists"></p>
+                    <button class="rsvp-btn">RSVP for Opening</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="exhibitions.js"></script>
+</body>
+</html>
